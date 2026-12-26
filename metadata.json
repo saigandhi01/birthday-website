@@ -1,0 +1,6 @@
+{
+  "name": "A Birthday Surprise",
+  "description": "A bespoke mobile-first birthday surprise experience with a gift reveal, Diwali-style fireworks, interactive keepsake letter, hearts, story chapters, wish jar, polaroid gallery, travel map, calendar card, blow-out candles, and final wish.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
